@@ -1,0 +1,88 @@
+/* 1. Estilo general de toda la página */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f9;
+}
+
+/* 2. Tarjeta superior (Box Model) */
+.card {
+    max-width: 400px;
+    margin: 0 auto 30px auto; /* Centra la caja */
+    padding: 25px;            /* Espacio interno */
+    background-color: white;
+    border-radius: 12px;      /* Esquinas redondeadas */
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+/* 3. Botón azul dentro de la tarjeta */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color:red;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Efecto al pasar el mouse por encima del botón */
+.btn:hover {
+    background-color: #003d82;
+}
+
+/* 4. Tabla de horarios */
+.contenedor-tabla {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #222;
+    color: white;
+}
+
+/* Filas alternadas (efecto cebra) y efecto al pasar el mouse */
+tbody tr:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #e2e8f0;
+}
+
+/* 5. Galería con Flexbox (pone las tarjetas una al lado de la otra) */
+.galeria {
+    display: flex;
+    gap: 15px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.proyecto {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* 6. Responsive (cuando la pantalla mide 600px o menos, como un celular) */
+@media screen and (max-width: 600px) {
+    .galeria {
+        flex-direction: column; /* Apila las tarjetas hacia abajo */
+    }
+}
